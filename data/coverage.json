@@ -1,6 +1,22 @@
 {
  "articles": [
   {
+   "id": "cf6ed7f2004bec6d",
+   "title": "UCLA study finds California has enough homeless students to fill five baseball stadiums",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOenpOMTZaSVZKLVhvd3k0M1M1Q2NHeTFUS054MVBPOFpLSnBKMDFkbnVLM2JIbm5pU0hHbzhGdTRiTDBnaHNXQk0yMUVTcUNkSkRTU2l1bGhLRHFSZ1dWc3BKQ25odTlQYVRFTWdNN19MMldfVGoyRTVvakR4TXJDTHk4UHcxeGpWWURhQ2pwbHpGWXBDVU5lNjB2bmhoNGkySmRRSVliTzl5bnBBUmpiWUtnV1g5cG9aVmx3U2lYU2pRVWpybDcwa2RhYw?oc=5",
+   "outlet": "CBS News",
+   "authors": [],
+   "date": "2026-11-28",
+   "topics": [
+    "homeless"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-11-28",
+   "summary": " UCLA study finds California has enough homeless students to fill five baseball stadiums    CBS News "
+  },
+  {
    "id": "9ce9f4a7e26c5dfe",
    "title": "Lighthouse Sanctuary program brings Thanksgiving joy to runaway, homeless youth",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU0FfbUp2eEVIckd0SWtrVnZiU1Q3OEZSVVBPaVRIVzU4dmFjS29ja0JTX093TFV0ckJYT1EyOVUyWUJLVERWcXRuSFM4Q0ZOREhxX25sZmdyZTdibmx6am5aMFp3ZHVzZm45U0N0b25scDFYRXZKdjJwNGo0Y2ZfMHo3d1ZFR2lMNVUyTm83UWFjR25qODltNzg1bW8xN2kyN3J3WjdRbWFzTVNOZzhmR19ybw?oc=5",
@@ -15,6 +31,22 @@
    "feed": "Google News — homelessness Berkeley/Oakland",
    "found_on": "2026-11-27",
    "summary": " Lighthouse Sanctuary program brings Thanksgiving joy to runaway, homeless youth    CBS News "
+  },
+  {
+   "id": "256bdd7245b7bd92",
+   "title": "Fire Leaves Port Reading Tenants Homeless Before Thanksgiving",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVUlSVklNNEIyWENEU3hpbGNjQjQ4dU9VR3cxT19Td3VUS1Q3R1p6MTk5NHNMNzRzMTJqMThvQ21yNGNZNkQ0bThCTjUyRW1PQ1hHRDVZMldrSVhtLTF2a25rV2JWR0RLYnNnVWN0R1N2Y3FlYnhmRVYyUlM2YTlvNnpSNVRYUld2c3FhVGhWX3JCbkE5SzNiTGxhSXNGcTRlWTdTREl3NnpubjB0YThkNS1fNjl4QWw5QWstdWdoNnNjaTBHYUJXblBoZUZwVDgySUh2djB4QlZQREx1bVNENnp3QV9GQQ?oc=5",
+   "outlet": "TAPinto",
+   "authors": [],
+   "date": "2026-11-27",
+   "topics": [
+    "homeless"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-11-28",
+   "summary": " Fire Leaves Port Reading Tenants Homeless Before Thanksgiving    TAPinto "
   },
   {
    "id": "e084a43004521cb6",
@@ -6890,5 +6922,5 @@
    "summary": " \"People are being treated unjustly and we need to fight back.\" \n The post  Advocates call for end to war on homeless people at SF City Hall  appeared first on  Street Spirit . "
   }
  ],
- "updated": "2026-11-27"
+ "updated": "2026-11-28"
 }
