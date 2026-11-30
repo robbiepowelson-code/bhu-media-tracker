@@ -1,11 +1,11 @@
 {
- "ran": "2026-11-29T14:19:07+00:00",
+ "ran": "2026-11-30T14:21:49+00:00",
  "feeds": [
   {
    "feed": "Google News \u2014 homelessness Berkeley/Oakland",
    "ok": true,
-   "entries": 10,
-   "matched": 0,
+   "entries": 9,
+   "matched": 1,
    "error": null
   },
   {
@@ -66,10 +66,10 @@
   },
   {
    "feed": "Bing News \u2014 street vendors East Bay",
-   "ok": true,
+   "ok": false,
    "entries": 0,
    "matched": 0,
-   "error": null
+   "error": "ParseError: not well-formed (invalid token): line 1, column 41"
   },
   {
    "feed": "SF Standard",
@@ -97,17 +97,17 @@
    "ok": false,
    "entries": 0,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "feed": "Reddit r/bayarea",
    "ok": false,
    "entries": 0,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
- "new_articles": 0,
+ "new_articles": 1,
  "changes": {
   "bylines_updated": [],
   "added": [],
