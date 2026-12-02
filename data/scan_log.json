@@ -1,11 +1,11 @@
 {
- "ran": "2026-12-01T14:24:47+00:00",
+ "ran": "2026-12-02T14:27:57+00:00",
  "feeds": [
   {
    "feed": "Google News \u2014 homelessness Berkeley/Oakland",
    "ok": true,
-   "entries": 17,
-   "matched": 4,
+   "entries": 25,
+   "matched": 2,
    "error": null
   },
   {
@@ -107,7 +107,7 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
- "new_articles": 4,
+ "new_articles": 2,
  "changes": {
   "bylines_updated": [],
   "added": [],
