@@ -1,6 +1,22 @@
 {
  "articles": [
   {
+   "id": "6d36a5840ebe5272",
+   "title": "Uncovering California’s long-hidden population of homeless youth",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRG51a0huTlpyeGhEek5OQVNuWWQ5SWJWeU1BSEFYMjVLLTBJSWpJZ1RXYlh1OVBxdlFmNHZiMmZEMWZnUXVmOGxnR011akQtbnlPcHJWeDlNTGg0R2xQdVpRRl9fbnFzUUdyS0JJR2R2ZUFHczl6Ylh1Qk54UGhsZXBUc1VkNWNmVUgzMHBSTnlWQ1Fvd2Y4dVZhNmNSc3l0bzRZZXlub1hMNTZwcjFGaEdjRm9ZQ0RKTWRkbg?oc=5",
+   "outlet": "UC Berkeley School of Public Health",
+   "authors": [],
+   "date": "2026-12-09",
+   "topics": [
+    "homeless"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-09",
+   "summary": " Uncovering California’s long-hidden population of homeless youth    UC Berkeley School of Public Health "
+  },
+  {
    "id": "8db1b4ce55025a64",
    "title": "Core pillar of California’s homelessness response potentially at risk, study says",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56RnRaNkt5UlFwVzZSd2JOLUJIUFF5eDhqbXl0NzlJRFRzZjByOWtMd29wbWowQ3hIVDNUam1ZdW1wdlJialF3OHgwdUxjaHlBY0hPWGt0U0ZodmZmWDJxNHB1NW5ZWV9XXzFacDEwdw?oc=5",
@@ -16,6 +32,55 @@
    "feed": "Google News — homelessness Berkeley/Oakland",
    "found_on": "2026-12-08",
    "summary": " Core pillar of California’s homelessness response potentially at risk, study says    The Mercury News "
+  },
+  {
+   "id": "e8c24b90aaf1ab65",
+   "title": "Oakland: Trade School For Homeless People Poised To Fight Sheriff Eviction",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQTFrVHRWdjB2elVzUTYyUW91cm00aTh5cDlNclh4aVFVaFkzOVdydlR5ZVBxRXkwaTZLeTBoZnZQcVZpd2pLdTFGYmpFdjJ3OUY4Rk1ZdHRpREQyc2dWbHlKclVfb1RPMHAtUjVZLTdSaGp0SFMyRVc2aEVJZFBoRHY0X0RLSGNLYkpkREdGYWI1SWFEMG9OYTJERUVfbG1IaE1YbkJCVQ?oc=5",
+   "outlet": "SFGATE",
+   "authors": [],
+   "date": "2026-12-08",
+   "topics": [
+    "homeless"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-09",
+   "summary": " Oakland: Trade School For Homeless People Poised To Fight Sheriff Eviction    SFGATE "
+  },
+  {
+   "id": "751cc93174764bab",
+   "title": "Hayward Bicyclist, 52 and Unhoused, Dies After Jackson Street Crash",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObFk3a1VZRXRsT2o3dTA2NVJuV1dPcjJJTXpqdkdveThRblAyd1dObFNneVpuRnh3TlR0MERXc1JVR1pmeDF0a044ZThReXJLQk16X1F0VTl4SG9vWjVNU3lscmJ6Wk1jaG8xWjNrNDdadjJvbWJ2bS1xOUxGU3JvSFNlVmx3WmdqV3U2Sk1vOGcxQnJlQTNmaVZvcw?oc=5",
+   "outlet": "Hoodline",
+   "authors": [],
+   "date": "2026-12-08",
+   "topics": [
+    "unhoused"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-09",
+   "summary": " Hayward Bicyclist, 52 and Unhoused, Dies After Jackson Street Crash    Hoodline "
+  },
+  {
+   "id": "b98682bd25580fce",
+   "title": "Supportive housing units were built to solve CA homelessness. Financial strain could wipe out many",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPOHNBWFZDWHpudkwyZ3lNQkxYaUZWZHktZEJZYzk5TEptZHRIV1NWMUNFNUFOME1XbUdKeWNGT0RKbThvcWtSMkwxZVIzblNfRmoycTRlZlZlMnpfVWNqRk03OGdabWZDaHRyMUhfcTQ1Q1gtUXlQV2tDTExpODlGVDRWUjludS1iY3Jaa1lmajZxMzN3emFMNUZTeDdLRXg2UGVGRThpQkViVzNEZGNxeGJaWEVENUxtZlk2TlhQT05ySy0zZk5LeVNGdG5tRXhOdGhXODFwN2xOOHl0UTNzN3ZvTDdMdw?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "authors": [],
+   "date": "2026-12-08",
+   "topics": [
+    "homeless",
+    "homelessness"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-09",
+   "summary": " Supportive housing units were built to solve CA homelessness. Financial strain could wipe out many    NewsBreak: Local News & Alerts "
   },
   {
    "id": "2cb42e867ffb5618",
@@ -7155,5 +7220,5 @@
    "summary": " \"People are being treated unjustly and we need to fight back.\" \n The post  Advocates call for end to war on homeless people at SF City Hall  appeared first on  Street Spirit . "
   }
  ],
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }
