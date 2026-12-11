@@ -1,6 +1,22 @@
 {
  "articles": [
   {
+   "id": "57b3e7954adbbb86",
+   "title": "California’s homeless housing is running out of money",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObmlhRmZ5RFoyaUVmaVczdmNIWUFfMUFMdG1lY255ODZzcVZfbnNuYTFKRUViV1l1RmFlRlRNejF2LUtna0ctYnhSc0tLSXhvQVBURFJPeF9FYS1PVFVRWW9KcGc4NG9UZDMwd0pZTmZBMG1xak95LU42QUxhZ3huYWhuNDEtMlNza0QxUUYyNGg?oc=5",
+   "outlet": "Lake County News,California",
+   "authors": [],
+   "date": "2026-12-11",
+   "topics": [
+    "homeless"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-11",
+   "summary": " California’s homeless housing is running out of money    Lake County News,California "
+  },
+  {
    "id": "a6614010d28265c6",
    "title": "Oakland readies program to put 20 unhoused residents on path to jobs and homes, but many questions remain",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdTRqUy1USVZtdG5FUTJydG56Y0N1YmpZNXNfVHhWVFZTT1BhYVZsMWtidFpGZlpHc1hBMjk3SE9NSUtidGpxZ2dtOVFGNGdqeVhIOXpYdnVhQ29PSER2VUI2Q1pwdEo2Yk1EQ0hPRTgydk1uOHgtYWNQX0JnV1dFR1Q2WXVZNW0xRVNOSTM1S1U0UGZUOE9wSkRVVkxiM0kzSDZfa25IYks0NFVFdW1FTXFQZXo1ZTRvSGgwV3NFLXpYdVRfUHlRdnZDc01iSDRyMVFuZUxESUk?oc=5",
@@ -80,6 +96,40 @@
    "feed": "Google News — homelessness Berkeley/Oakland",
    "found_on": "2026-12-10",
    "summary": " Mamdani's $162M NYC Homelessness Plan Explained    Hoodline "
+  },
+  {
+   "id": "7803d3c9f33d0c23",
+   "title": "California Risks Losing Thousands of Homeless Housing Units, Report Says",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakhIZ3NrYW5iYXFMS2VOWXozaXZVM3VOZ1dMU3VST3hMdk0zZHF4Z19xR2hHc0xGTUpLV2l2a1VUaGlJM2xsRmhCblFVdTJ5LUpMZ2FZVENlSm1JZXJScGhTZklxYzN5Z2FBV3JiNUdQbWR5VVpybGM1OWFsS0FpRkFqUDZqOURkMVhRVXNST081WmJCRlNzWVJNYlo0WWs?oc=5",
+   "outlet": "Capital & Main",
+   "authors": [],
+   "date": "2026-12-10",
+   "topics": [
+    "homeless"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-11",
+   "summary": " California Risks Losing Thousands of Homeless Housing Units, Report Says    Capital & Main "
+  },
+  {
+   "id": "1024e64975f866ca",
+   "title": "Oakland’s towing contractor has been overcharging vehicle owners",
+   "url": "https://oaklandside.org/2026/12/10/oaklands-towing-contractor-has-been-overcharging-vehicle-owners/",
+   "outlet": "The Oaklandside",
+   "authors": [
+    "Natalie Orenstein"
+   ],
+   "date": "2026-12-10",
+   "topics": [
+    "encampment"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "The Oaklandside",
+   "found_on": "2026-12-11",
+   "summary": "  Oakland’s towing contractor has been overcharging vehicle owners  \n  Auto Plus tows thousands of cars each year on behalf of the city. \n\" data-large-file=\"https://oaklandside.org/wp-content/uploads/2026/12/large-EncampmentFiles-JK-16.jpg\" /> \n A whistleblower tip about Auto Plus Towing resulted in"
   },
   {
    "id": "6d36a5840ebe5272",
@@ -7368,5 +7418,5 @@
    "summary": " \"People are being treated unjustly and we need to fight back.\" \n The post  Advocates call for end to war on homeless people at SF City Hall  appeared first on  Street Spirit . "
   }
  ],
- "updated": "2026-12-10"
+ "updated": "2026-12-11"
 }
