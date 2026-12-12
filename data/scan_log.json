@@ -1,11 +1,11 @@
 {
- "ran": "2026-12-11T14:23:58+00:00",
+ "ran": "2026-12-12T14:20:51+00:00",
  "feeds": [
   {
    "feed": "Google News \u2014 homelessness Berkeley/Oakland",
    "ok": true,
-   "entries": 17,
-   "matched": 2,
+   "entries": 10,
+   "matched": 1,
    "error": null
   },
   {
@@ -26,14 +26,14 @@
    "feed": "Berkeleyside",
    "ok": true,
    "entries": 12,
-   "matched": 0,
+   "matched": 1,
    "error": null
   },
   {
    "feed": "The Oaklandside",
    "ok": true,
    "entries": 20,
-   "matched": 1,
+   "matched": 0,
    "error": null
   },
   {
@@ -66,10 +66,10 @@
   },
   {
    "feed": "Bing News \u2014 street vendors East Bay",
-   "ok": false,
+   "ok": true,
    "entries": 0,
    "matched": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 41"
+   "error": null
   },
   {
    "feed": "SF Standard",
@@ -107,12 +107,14 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
- "new_articles": 3,
+ "new_articles": 2,
  "changes": {
   "bylines_updated": [
-   "Natalie Orenstein \u2014 Oakland\u2019s towing contractor has been overcharging vehicle owners"
+   "Skylla Mumana \u2014 Long live the taco truck. Here\u2019s the best one in the East Bay"
   ],
-  "added": [],
+  "added": [
+   "Skylla Mumana (Berkeleyside) \u2014 Long live the taco truck. Here\u2019s the best one in the East Bay"
+  ],
   "restored": [],
   "removed": [],
   "flagged": []
