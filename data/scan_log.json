@@ -1,18 +1,18 @@
 {
- "ran": "2026-12-12T14:20:51+00:00",
+ "ran": "2026-12-13T14:21:04+00:00",
  "feeds": [
   {
    "feed": "Google News \u2014 homelessness Berkeley/Oakland",
    "ok": true,
-   "entries": 10,
+   "entries": 6,
    "matched": 1,
    "error": null
   },
   {
    "feed": "Google News \u2014 street vendors Berkeley/Oakland",
    "ok": true,
-   "entries": 0,
-   "matched": 0,
+   "entries": 1,
+   "matched": 1,
    "error": null
   },
   {
@@ -26,7 +26,7 @@
    "feed": "Berkeleyside",
    "ok": true,
    "entries": 12,
-   "matched": 1,
+   "matched": 0,
    "error": null
   },
   {
@@ -97,24 +97,20 @@
    "ok": false,
    "entries": 0,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "Reddit r/bayarea",
    "ok": false,
    "entries": 0,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 404: Not Found"
   }
  ],
  "new_articles": 2,
  "changes": {
-  "bylines_updated": [
-   "Skylla Mumana \u2014 Long live the taco truck. Here\u2019s the best one in the East Bay"
-  ],
-  "added": [
-   "Skylla Mumana (Berkeleyside) \u2014 Long live the taco truck. Here\u2019s the best one in the East Bay"
-  ],
+  "bylines_updated": [],
+  "added": [],
   "restored": [],
   "removed": [],
   "flagged": []
