@@ -1,6 +1,74 @@
 {
  "articles": [
   {
+   "id": "bddbd2031f330e54",
+   "title": "Homeless man says city worker ran over him with a tractor",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMU5tTVZYa0FyWEctTkw2RUlTNDNDanZfNm5uOWtRQ25uNFR2aEdkQTRjdFNRWUN6RHJfQm9obU5DZUcwRFJuaTNXNklkU0VNNVU5d2lBOEdEQWpDZ3hpSnM3dllQamhCZExsN01qVlZqaXY3WldHeFZpME80ZXVqTnN3MjJLRHM?oc=5",
+   "outlet": "The Oaklandside",
+   "authors": [],
+   "date": "2026-12-16",
+   "topics": [
+    "homeless"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-16",
+   "summary": " Homeless man says city worker ran over him with a tractor    The Oaklandside "
+  },
+  {
+   "id": "c3aeb4b0b87029f5",
+   "title": "Central Valley Seniors Face Food Insecurity | Culturally Sensitive Food Assistance | Remembering Those Who Died While Experiencing Homelessness",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxObkZBb1lwR21QYVVUbWV0c3dLcVNrV092dVRlLVBuT1dnZnpQZjFKNmFkT2xya2oxaExsMG10WTlhbnhkX25La203MGc3S0V1OUhVY1ZkYTBmZ29EYXhjTWx0bmtmeE41dXZ4SHhOc0JpTXBXb0Fjai1NaW5YRGFxekxmY3ZuNEFaS1Q3RHNjVVlDODlrcTA5N1ZlUHV4MHYzZDBjdjZOOVY4YXhuVWp0OVVGWnM0a1FQcV9TSGFUYllUbG11czZhSDZMU1p6NVgtWW9VSGhtNFBmNUk4ZV9PSjRJc3FncEVwaEFSakpDMURaT2VvR0c1R0ZTQnA0OFAxYmlVYW5lc3BmOEJCNjFlcDRYeTFnZUIw?oc=5",
+   "outlet": "capradio.org",
+   "authors": [],
+   "date": "2026-12-15",
+   "topics": [
+    "homeless",
+    "homelessness"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-16",
+   "summary": " Central Valley Seniors Face Food Insecurity | Culturally Sensitive Food Assistance | Remembering Those Who Died While Experiencing Homelessness    capradio.org "
+  },
+  {
+   "id": "b34f51c9da5a254b",
+   "title": "How Unhoused People Created a Rent-Free Community in California",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUlVhRFNsZHFwSm5QRFNqc1J2b21XMzRZbFAyLS1JUUZLV3BLRWxmc2g3Mzk3SjcwcGFCZ3UwbjVXdEJrTTlmUHVGTTdZOUZ0ZFpLbl9uc1F6NDcyRU9XcFBlWWtzZUZDcGNyRWg3bEVUYy1nb2t4Q3JPSElod2RlZTU2aldTVndsSXNCdzRGbkpIcXN6SnRqZGNVVjhwU1ZWV3c?oc=5",
+   "outlet": "Shelterforce",
+   "authors": [],
+   "date": "2026-12-15",
+   "topics": [
+    "shelter",
+    "unhoused"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-16",
+   "summary": " How Unhoused People Created a Rent-Free Community in California    Shelterforce "
+  },
+  {
+   "id": "95b8b8561ec1eb56",
+   "title": "Unhoused man run over by Oakland Public Works vehicle",
+   "url": "https://thestreetspirit.org/2026/12/15/unhoused-man-run-over-by-oakland-public-works-truck/",
+   "outlet": "Street Spirit",
+   "authors": [
+    "Alastair Boone"
+   ],
+   "date": "2026-12-15",
+   "topics": [
+    "unhoused"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Street Spirit",
+   "found_on": "2026-12-16",
+   "summary": " Carl Moncrease says a city crew ran over his head and body while he was asleep inside his tent. \n The post  Unhoused man run over by Oakland Public Works vehicle   appeared first on  Street Spirit . "
+  },
+  {
    "id": "aa1e7898492d1c53",
    "title": "A new understanding of homelessness",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbnJfZlBDU0F4cjR1MVNOaVN6TGxKeDY3YUNvS1R5V0wxMHJycFR4R0RwVkE5UDZMdTNtRXY3dTVfalZqcEs2VE9UMmtpUmthTHczR0hmeXgxaXlqUnFOUDN5MnlyQTQxQ3RlUV9PQ0pmckItczZ6R2p3ZHVDclJJUWNiVWV4dGVaNVowdA?oc=5",
@@ -7550,5 +7618,5 @@
    "summary": " \"People are being treated unjustly and we need to fight back.\" \n The post  Advocates call for end to war on homeless people at SF City Hall  appeared first on  Street Spirit . "
   }
  ],
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }

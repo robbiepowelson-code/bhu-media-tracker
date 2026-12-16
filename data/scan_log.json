@@ -1,11 +1,11 @@
 {
- "ran": "2026-12-15T14:24:04+00:00",
+ "ran": "2026-12-16T14:19:05+00:00",
  "feeds": [
   {
    "feed": "Google News \u2014 homelessness Berkeley/Oakland",
    "ok": true,
-   "entries": 9,
-   "matched": 2,
+   "entries": 11,
+   "matched": 3,
    "error": null
   },
   {
@@ -47,7 +47,7 @@
    "feed": "Street Spirit",
    "ok": true,
    "entries": 10,
-   "matched": 0,
+   "matched": 1,
    "error": null
   },
   {
@@ -107,9 +107,11 @@
    "error": "HTTPError: HTTP Error 404: Not Found"
   }
  ],
- "new_articles": 2,
+ "new_articles": 4,
  "changes": {
-  "bylines_updated": [],
+  "bylines_updated": [
+   "Alastair Boone \u2014 Unhoused man run over by Oakland Public Works vehicle"
+  ],
   "added": [],
   "restored": [],
   "removed": [],
