@@ -1,11 +1,11 @@
 {
- "ran": "2026-12-16T14:19:05+00:00",
+ "ran": "2026-12-17T14:19:12+00:00",
  "feeds": [
   {
    "feed": "Google News \u2014 homelessness Berkeley/Oakland",
    "ok": true,
-   "entries": 11,
-   "matched": 3,
+   "entries": 10,
+   "matched": 1,
    "error": null
   },
   {
@@ -45,10 +45,10 @@
   },
   {
    "feed": "Street Spirit",
-   "ok": true,
-   "entries": 10,
-   "matched": 1,
-   "error": null
+   "ok": false,
+   "entries": 0,
+   "matched": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "KQED News",
@@ -107,11 +107,9 @@
    "error": "HTTPError: HTTP Error 404: Not Found"
   }
  ],
- "new_articles": 4,
+ "new_articles": 1,
  "changes": {
-  "bylines_updated": [
-   "Alastair Boone \u2014 Unhoused man run over by Oakland Public Works vehicle"
-  ],
+  "bylines_updated": [],
   "added": [],
   "restored": [],
   "removed": [],
