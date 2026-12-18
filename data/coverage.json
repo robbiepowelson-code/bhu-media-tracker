@@ -1,6 +1,73 @@
 {
  "articles": [
   {
+   "id": "ac85f6fb19e3547c",
+   "title": "Newsom’s homelessness task force hasn’t cleared an encampment since 2025",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjlUUjNDZlhSaTdBeUdoUXFJRjRCVF9FRGVzNUgxc2dPc01iT0RRT3daRElhYXNYUGtWVEFwaXZQVENoNmhTREVGU29wLUEtRlVGWnkzZXZIRUo1WUtocWVlZVVxdlFxLWZSdktVR2Z1Y2RSeF9sY21SSVg2clR6dDBqdW9lZlU?oc=5",
+   "outlet": "CalMatters",
+   "authors": [],
+   "date": "2026-12-18",
+   "topics": [
+    "encampment",
+    "homeless",
+    "homelessness"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-18",
+   "summary": " Newsom’s homelessness task force hasn’t cleared an encampment since 2025    CalMatters "
+  },
+  {
+   "id": "646b9880dfe30e13",
+   "title": "MCREST needs more funding for winter month shelters",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeHZzSlNoMjZkbHZYSUx3aUdERXVMN2lSclp1UzJydWtid0Vjb1pUX0xxX2g0bW5oV0JseEJBeXNrVklJSS11WWN4d2pjb2laWjU4ZjFIejJTcjk2RlVTUjFya3dCeGp6QWYzQ3FqWDhvcVV4aVdud3d1a3ZuRmk0dE8yVXR0dmc?oc=5",
+   "outlet": "WDET 101.9 FM",
+   "authors": [],
+   "date": "2026-12-17",
+   "topics": [
+    "shelter"
+   ],
+   "notable": false,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-18",
+   "summary": " MCREST needs more funding for winter month shelters    WDET 101.9 FM "
+  },
+  {
+   "id": "a262fd1088f3e7fe",
+   "title": "West Oakland Homeless Man Says City Crew's Tractor Ran Over Him in His Tent",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYmNhT2JWX09SR09pR0kyNHpDLU80elM3bjgxcmM0c1o5WFdMaDVLZW5GM25HbFI3cTlscjlRdzh1dzY0c1lLVHJHT3FDN2pBNlAxYjNmTTA0ZTVjTUhmM2lubWtTYll0enlXY0FqY2dWTW9JNDRYcnE3aEwteHJIelFnaFhMTzBCbzBGU250TlQ1dUo1UDJubUFzN3B4RDZMWHB5RWo3OFo?oc=5",
+   "outlet": "Hoodline",
+   "authors": [],
+   "date": "2026-12-17",
+   "topics": [
+    "homeless"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-18",
+   "summary": " West Oakland Homeless Man Says City Crew's Tractor Ran Over Him in His Tent    Hoodline "
+  },
+  {
+   "id": "8ea3df0cfded933b",
+   "title": "St. Paul Toy Store Snubs City Award, Says Mayor Should Resign Over Encampment Sweep",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMzd5c3c3RWVLd3M5VkVQS0tOT3o1aE1IUl9mQ1J1X0toRGNkZ3Y2blpxTGVnNTV5TWRuTmc4RkRBQ3pSUTBGYWlMaFNQQWp3NGtVUWxtMzhzOFg5OXF2Z3AzTllPdDZMNXVHQ0dteWZHVFdQRHBKVXlhOE1mdEItUXUySF9QSFB2UHdVMVhKOU9qVHpwcmx5WEsteU1lNlpYUHFGRGdQem4tOC0zX1FLNw?oc=5",
+   "outlet": "Hoodline",
+   "authors": [],
+   "date": "2026-12-17",
+   "topics": [
+    "encampment",
+    "sweep"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — encampment sweeps East Bay",
+   "found_on": "2026-12-18",
+   "summary": " St. Paul Toy Store Snubs City Award, Says Mayor Should Resign Over Encampment Sweep    Hoodline "
+  },
+  {
    "id": "bddbd2031f330e54",
    "title": "Homeless man says city worker ran over him with a tractor",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMU5tTVZYa0FyWEctTkw2RUlTNDNDanZfNm5uOWtRQ25uNFR2aEdkQTRjdFNRWUN6RHJfQm9obU5DZUcwRFJuaTNXNklkU0VNNVU5d2lBOEdEQWpDZ3hpSnM3dllQamhCZExsN01qVlZqaXY3WldHeFZpME80ZXVqTnN3MjJLRHM?oc=5",
@@ -7634,5 +7701,5 @@
    "summary": " \"People are being treated unjustly and we need to fight back.\" \n The post  Advocates call for end to war on homeless people at SF City Hall  appeared first on  Street Spirit . "
   }
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }
