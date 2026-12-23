@@ -1,11 +1,11 @@
 {
- "ran": "2026-12-22T14:19:52+00:00",
+ "ran": "2026-12-23T14:19:58+00:00",
  "feeds": [
   {
    "feed": "Google News \u2014 homelessness Berkeley/Oakland",
    "ok": true,
-   "entries": 10,
-   "matched": 1,
+   "entries": 23,
+   "matched": 2,
    "error": null
   },
   {
@@ -18,7 +18,7 @@
   {
    "feed": "Google News \u2014 encampment sweeps East Bay",
    "ok": true,
-   "entries": 6,
+   "entries": 4,
    "matched": 0,
    "error": null
   },
@@ -45,10 +45,10 @@
   },
   {
    "feed": "Street Spirit",
-   "ok": false,
-   "entries": 0,
+   "ok": true,
+   "entries": 10,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": null
   },
   {
    "feed": "KQED News",
@@ -60,7 +60,7 @@
   {
    "feed": "Bing News \u2014 homelessness Berkeley/Oakland",
    "ok": true,
-   "entries": 3,
+   "entries": 0,
    "matched": 0,
    "error": null
   },
@@ -107,12 +107,14 @@
    "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
- "new_articles": 1,
+ "new_articles": 2,
  "changes": {
   "bylines_updated": [],
   "added": [],
   "restored": [],
   "removed": [],
-  "flagged": []
+  "flagged": [
+   "Ashley McBride (The Oaklandside) \u2014 153 days since byline"
+  ]
  }
 }
