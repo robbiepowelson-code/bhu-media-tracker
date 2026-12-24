@@ -1,11 +1,11 @@
 {
- "ran": "2026-12-23T14:19:58+00:00",
+ "ran": "2026-12-24T14:19:01+00:00",
  "feeds": [
   {
    "feed": "Google News \u2014 homelessness Berkeley/Oakland",
    "ok": true,
-   "entries": 23,
-   "matched": 2,
+   "entries": 31,
+   "matched": 1,
    "error": null
   },
   {
@@ -18,7 +18,7 @@
   {
    "feed": "Google News \u2014 encampment sweeps East Bay",
    "ok": true,
-   "entries": 4,
+   "entries": 3,
    "matched": 0,
    "error": null
   },
@@ -33,7 +33,7 @@
    "feed": "The Oaklandside",
    "ok": true,
    "entries": 20,
-   "matched": 0,
+   "matched": 1,
    "error": null
   },
   {
@@ -75,7 +75,7 @@
    "feed": "SF Standard",
    "ok": true,
    "entries": 10,
-   "matched": 0,
+   "matched": 1,
    "error": null
   },
   {
@@ -97,24 +97,27 @@
    "ok": false,
    "entries": 0,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "feed": "Reddit r/bayarea",
    "ok": false,
    "entries": 0,
    "matched": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "error": "HTTPError: HTTP Error 404: Not Found"
   }
  ],
- "new_articles": 2,
+ "new_articles": 3,
  "changes": {
-  "bylines_updated": [],
-  "added": [],
+  "bylines_updated": [
+   "Darwin BondGraham \u2014 2026: The year in Oakland",
+   "George Kelly \u2014 Oakland ex-mayor Sheng Thao faces 95 years in prison. Does her appeal "
+  ],
+  "added": [
+   "George Kelly (The San Francisco Standard) \u2014 Oakland ex-mayor Sheng Thao faces 95 years in prison. Does her appeal "
+  ],
   "restored": [],
   "removed": [],
-  "flagged": [
-   "Ashley McBride (The Oaklandside) \u2014 153 days since byline"
-  ]
+  "flagged": []
  }
 }

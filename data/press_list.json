@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "contacts": [
   {
    "id": "oaklandvoices@gmail.com",
@@ -34,9 +34,9 @@
    "relevance": "HIGH — Oaklandside leads OPD/records coverage",
    "source": "seed_spreadsheet",
    "added": "2026-07-14",
-   "last_byline": "2026-08-04",
-   "last_byline_url": "https://oaklandside.org/2026/08/04/homeless-shooting-fruitvale-oakland-police-records-lawsuit/",
-   "byline_count": 1,
+   "last_byline": "2026-12-23",
+   "last_byline_url": "https://oaklandside.org/2026/12/23/2026-the-year-in-oakland/",
+   "byline_count": 2,
    "seeded": true
   },
   {
@@ -2259,6 +2259,25 @@
    "added": "2026-12-12",
    "last_byline": "2026-12-11",
    "last_byline_url": "https://www.berkeleyside.org/2026/12/11/tacos-sinaloa-best-taco-truck-east-bay",
+   "byline_count": 1,
+   "seeded": false
+  },
+  {
+   "id": "george_kelly",
+   "name": "George Kelly",
+   "outlet": "The San Francisco Standard",
+   "email": null,
+   "category": "Reporter / journalist",
+   "beat": "auto: sweep",
+   "phone": null,
+   "status": "new",
+   "status_note": "auto-added from byline — needs contact info",
+   "deliverability_note": null,
+   "relevance": null,
+   "source": "auto_scan",
+   "added": "2026-12-24",
+   "last_byline": "2026-12-23",
+   "last_byline_url": "https://sfstandard.com/2026/12/23/oakland-s-ex-mayor-faces-95-years-prison-does-appeal-have-any-hope/",
    "byline_count": 1,
    "seeded": false
   }
