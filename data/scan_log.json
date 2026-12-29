@@ -1,18 +1,18 @@
 {
- "ran": "2026-12-28T14:20:12+00:00",
+ "ran": "2026-12-29T14:19:09+00:00",
  "feeds": [
   {
    "feed": "Google News \u2014 homelessness Berkeley/Oakland",
    "ok": true,
-   "entries": 11,
-   "matched": 5,
+   "entries": 23,
+   "matched": 7,
    "error": null
   },
   {
    "feed": "Google News \u2014 street vendors Berkeley/Oakland",
    "ok": true,
    "entries": 1,
-   "matched": 1,
+   "matched": 0,
    "error": null
   },
   {
@@ -107,7 +107,7 @@
    "error": "HTTPError: HTTP Error 404: Not Found"
   }
  ],
- "new_articles": 6,
+ "new_articles": 7,
  "changes": {
   "bylines_updated": [],
   "added": [],

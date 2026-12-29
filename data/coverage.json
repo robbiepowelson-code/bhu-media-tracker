@@ -1,6 +1,55 @@
 {
  "articles": [
   {
+   "id": "a6abf28bebb49fe5",
+   "title": "Trump takes $4 billion homelessness funding fight to Supreme Court",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZUxVZXlfSnVJeW9hU0RCSzBNSjM5X2pyWGtrRUE5dk9PUmw0NGFrRW5YMnQ4SnViMVllUHZnWmhWTXFsQ3ZzcjdsbnMzdnN6ZXNHRURDeXE3M2FWeUNNcFdVODVOdnRuRmtMa0JJU3ZVZEw5eEYzNi15VGpqQWJOVVVwYXllUkhyZU9GVW9sZlViYmM?oc=5",
+   "outlet": "The San Joaquin Valley Sun",
+   "authors": [],
+   "date": "2026-12-29",
+   "topics": [
+    "homeless",
+    "homelessness"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-29",
+   "summary": " Trump takes $4 billion homelessness funding fight to Supreme Court    The San Joaquin Valley Sun "
+  },
+  {
+   "id": "1f8576324c55c515",
+   "title": "St. Paul Man, 39, Lands Apartment After 3 Years Homeless as Camps Close",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZjVXcVRDNy1xMnAwTkRaX0R0bWNDdXpwZkNoOEM2NUllSUNQYnhKSmtFRmtkdlZ6TDM3YWJqV2I5UTd2cFZhWjFxMnJ6ZmpuVGlrelJSR21fX2JiOHRUQUFuYzRHMVpWZVRyclNxMmtkbXYwWUZjNG82aW96ckhpR1ZXTUkwMWRRU21QczNZWWpTaU9sN1FSUno4V3RDSXM?oc=5",
+   "outlet": "Hoodline",
+   "authors": [],
+   "date": "2026-12-29",
+   "topics": [
+    "homeless"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-29",
+   "summary": " St. Paul Man, 39, Lands Apartment After 3 Years Homeless as Camps Close    Hoodline "
+  },
+  {
+   "id": "00ae2668db09279e",
+   "title": "Homeless person sleeping in med area at 215th St, Queens NY",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV3l1RlB1Ykc0a1BvREVzNnQzZGxhT0NhX3N1UURRNkRQd0g5Tk5hajBpT3ZOQmUxWUNlQ1Q1aDhCZFdxb2MwMUpLMFJsZERkSVh2bTRBRk12TVE1LTR5NHgzOGdQb0haYUpOMi1zazVieVFhWmFnSkRqQUU0UHVEd1JGcTd3Sy1GSS1lLU9yZVVSeTl4M2pETVh1S0lCRFBHbjBMcmw5bTdsc1B1NTVfd1hNSFN2UQ?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "authors": [],
+   "date": "2026-12-29",
+   "topics": [
+    "homeless"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-29",
+   "summary": " Homeless person sleeping in med area at 215th St, Queens NY    NewsBreak: Local News & Alerts "
+  },
+  {
    "id": "9a0de5ca330fae59",
    "title": "California’s Homeless Encampment Task Force Hasn’t Cleared a Single Site This Year as Cities Struggle With Shelter Availability",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdkg4dG9KWWRSTzdLaWZGN1BfWkc2N1pSS2twRVV3NWVacDd5WnRWU2dpeXFCb1pGOG1fRmNWZnNWd0F6ZlRiUnlnaXZybHI0akZFaW5oSkZqUlBWZThFMExJV2ZtX1M3MkpGUUR6ZVprSWdtZTViaWFxU2RVV2w0aEhDYTVzNVhYUU5vQTZn?oc=5",
@@ -33,6 +82,55 @@
    "feed": "Google News — street vendors Berkeley/Oakland",
    "found_on": "2026-12-28",
    "summary": " Canal Street Vending Conflict Continues in NYC Chinatown    Hoodline "
+  },
+  {
+   "id": "ae4e9e0dfd307128",
+   "title": "Trump Administration Asks Supreme Court To Unlock $1.3B Homelessness Grant Overhaul",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS0c4NERocF9GT2lZWVBNQmlhZE5ZaVY5TDVzUmtUVGk2T214WjcxUTZBVDBTYVljb2hBRHg2R1VBSlNYUVNlWER1WTRubTBJeGcyREZBLWs4a3BCN21vbjZRWWZSMExkdjRzMHM4ckRPbTFlVnI1WjdpUGNSUnkyNDhhQnlKazZod3BvZGtQc1ZxTHJ2RnA0WVdwRHdfeE1xSDRUbVNrb2xLT09mdWx4ZHNn?oc=5",
+   "outlet": "Hoodline",
+   "authors": [],
+   "date": "2026-12-28",
+   "topics": [
+    "homeless",
+    "homelessness"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-29",
+   "summary": " Trump Administration Asks Supreme Court To Unlock $1.3B Homelessness Grant Overhaul    Hoodline "
+  },
+  {
+   "id": "ca6334a2c9960f36",
+   "title": "Post Road Inn Motel Will Become Affordable Apartments For The Homeless",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlU0QnkwWi00dWZKak5jTEJrTmxlZjBvbnItYlJNcWZMOHRUSm5rcGk4XzdNQndkOFkxLUxnSEpHUDFMN1h4MC1DaFRDZ0ExNVI3TDVsYl91b1NqSHdFUTNuMEdaZElZTlU2aWpLOHdFclFhdmhZT21ZbFRDbGhDQTdkeTYzRkF6dm4tX0xPMEl1MjBMNmx5czE5MDh3Q0J6NWhoWtIBwAFBVV95cUxOYjZLekQ5TWlDaDY0elpDdWRieElBeG1HeVpETnB1ajdFdExlTWx5MllWNFpOdWZuOTg5SHM0VS1EZkgyUy11aGhITHdxRllfMlViaGkzN0ViOFllZUozOVlUZm9TZ3pPN1k1R3pMSFFtUnFZRnlPRExubGg0cTRDS0NOczN6d21JaFZGSVNSWlNWVXVfSURsSjJaVWtBYTBCQ3h3d2J5TW9vNHFiTnJyaEw1bGhFZlNkOU1XYnlEZjM?oc=5",
+   "outlet": "Patch",
+   "authors": [],
+   "date": "2026-12-28",
+   "topics": [
+    "homeless"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-29",
+   "summary": " Post Road Inn Motel Will Become Affordable Apartments For The Homeless    Patch "
+  },
+  {
+   "id": "427b81b4dc209b23",
+   "title": "NYC Code Blue Outreach Contract Expands Homeless Services",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaWRIX0U4c2ZQY1o1V005YXliaDhtS0tzVVU5T1NlTEJkN2x4TmZoUkhBbGUzbnlzOVhINGc2RDk4WTJ2MlhLWUc0UFVCLVlxaHg1TlROUkRGejBRZ2xpTmtpU2VTZExZS3J3aXhVMlNWZV9QVFhmTVB4Q2FtNl82OWIxeHB1RGhYeGZ2MFZR?oc=5",
+   "outlet": "Hoodline",
+   "authors": [],
+   "date": "2026-12-28",
+   "topics": [
+    "homeless"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-29",
+   "summary": " NYC Code Blue Outreach Contract Expands Homeless Services    Hoodline "
   },
   {
    "id": "41a903edea4d80c8",
@@ -82,6 +180,22 @@
    "feed": "Google News — homelessness Berkeley/Oakland",
    "found_on": "2026-12-28",
    "summary": " Oakland is overwhelmed by homelessness, drug abuse, and rising crime. Fentanyl overdoses are common, and police presence is minimal. Residents feel abandoned. #OaklandCrisis #Homelessness #FentanylEpidemic #CrimeWave #NoPoliceP...    NewsBreak: Local News & Alerts "
+  },
+  {
+   "id": "929bf334698fce44",
+   "title": "Oakland California Homeless Crisis #homeless #california #oakland #unitedstates #help",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOElZZEpfVFM2RDdCeXRMa2h3S0txVFRISjFhTHl6c1pMdXdUYzlKR1JCcVZBY0FNWHFRdmx3X2cycmdBN0NIZFZ1aktRSlVzLUpwWlB2QkY4RVY4NU0tTDAyYkRDY2owWTJCX1ZaM1dfN0tQMWs0MkkwbjBaQklJWjkweVdOVjNqVXl2Rl9TNWxYd0daa3lmZEwzRDJpaV9JWHVOTHJXSlItdFM1TGIxSGhGa2NQeU5iSi1GWm1zc2RybzBKNnltaDVhZXhtMmVoVXdWb3JfSkM?oc=5",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "authors": [],
+   "date": "2026-12-27",
+   "topics": [
+    "homeless"
+   ],
+   "notable": true,
+   "kind": "news",
+   "feed": "Google News — homelessness Berkeley/Oakland",
+   "found_on": "2026-12-29",
+   "summary": " Oakland California Homeless Crisis #homeless #california #oakland #unitedstates #help    NewsBreak: Local News & Alerts "
   },
   {
    "id": "fb8d1aca93d9c03e",
@@ -8100,5 +8214,5 @@
    "summary": " \"People are being treated unjustly and we need to fight back.\" \n The post  Advocates call for end to war on homeless people at SF City Hall  appeared first on  Street Spirit . "
   }
  ],
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }
