@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "contacts": [
   {
    "id": "oaklandvoices@gmail.com",
@@ -2023,8 +2023,8 @@
    "category": "Reporter / journalist",
    "beat": null,
    "phone": null,
-   "status": "new",
-   "status_note": "auto-added from byline — needs contact info",
+   "status": "stale-warning",
+   "status_note": "no byline in 153 days — will be removed at 183",
    "deliverability_note": null,
    "relevance": null,
    "source": "auto_scan",

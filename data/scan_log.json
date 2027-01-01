@@ -1,11 +1,11 @@
 {
- "ran": "2026-12-31T14:19:14+00:00",
+ "ran": "2027-01-01T14:19:03+00:00",
  "feeds": [
   {
    "feed": "Google News \u2014 homelessness Berkeley/Oakland",
    "ok": true,
-   "entries": 39,
-   "matched": 7,
+   "entries": 23,
+   "matched": 2,
    "error": null
   },
   {
@@ -59,10 +59,10 @@
   },
   {
    "feed": "Bing News \u2014 homelessness Berkeley/Oakland",
-   "ok": true,
+   "ok": false,
    "entries": 0,
    "matched": 0,
-   "error": null
+   "error": "ParseError: not well-formed (invalid token): line 1, column 41"
   },
   {
    "feed": "Bing News \u2014 street vendors East Bay",
@@ -107,12 +107,14 @@
    "error": "HTTPError: HTTP Error 404: Not Found"
   }
  ],
- "new_articles": 7,
+ "new_articles": 2,
  "changes": {
   "bylines_updated": [],
   "added": [],
   "restored": [],
   "removed": [],
-  "flagged": []
+  "flagged": [
+   "Bradley Penner (Street Spirit) \u2014 153 days since byline"
+  ]
  }
 }
